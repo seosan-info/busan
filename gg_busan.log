@@ -1,0 +1,368 @@
+[write] guide/           부산광역시 생활정보 총정리 — 야간병원·약국, 마트 휴무일, 놀이터·키즈카페, 아이랑 갈만한곳 | 부산광역시
+[write] guide/hospital/  부산광역시 야간병원·휴일 문 여는 병원·소아과·약국 (7,345곳) | 부산광역시 생활정보
+[write] guide/hospital/busanjin-gu/ 부산광역시 부산진구 병의원·약국 (1,104곳) | 부산광역시 생활정보
+[write] guide/hospital/haeundae-gu/ 부산광역시 해운대구 병의원·약국 (890곳) | 부산광역시 생활정보
+[write] guide/hospital/dongrae-gu/ 부산광역시 동래구 병의원·약국 (693곳) | 부산광역시 생활정보
+[write] guide/hospital/saha-gu/ 부산광역시 사하구 병의원·약국 (572곳) | 부산광역시 생활정보
+[write] guide/hospital/nam-gu/ 부산광역시 남구 병의원·약국 (536곳) | 부산광역시 생활정보
+[write] guide/hospital/yeonje-gu/ 부산광역시 연제구 병의원·약국 (509곳) | 부산광역시 생활정보
+[write] guide/hospital/buk-gu/ 부산광역시 북구 병의원·약국 (500곳) | 부산광역시 생활정보
+[write] guide/hospital/geumjeong-gu/ 부산광역시 금정구 병의원·약국 (474곳) | 부산광역시 생활정보
+[write] guide/hospital/suyeong-gu/ 부산광역시 수영구 병의원·약국 (439곳) | 부산광역시 생활정보
+[write] guide/hospital/sasang-gu/ 부산광역시 사상구 병의원·약국 (321곳) | 부산광역시 생활정보
+[write] guide/hospital/gijang-gun/ 부산광역시 기장군 병의원·약국 (281곳) | 부산광역시 생활정보
+[write] guide/hospital/seo-gu/ 부산광역시 서구 병의원·약국 (236곳) | 부산광역시 생활정보
+[write] guide/hospital/dong-gu/ 부산광역시 동구 병의원·약국 (224곳) | 부산광역시 생활정보
+[write] guide/hospital/jung-gu/ 부산광역시 중구 병의원·약국 (197곳) | 부산광역시 생활정보
+[write] guide/hospital/yeongdo-gu/ 부산광역시 영도구 병의원·약국 (189곳) | 부산광역시 생활정보
+[write] guide/hospital/gangseo-gu/ 부산광역시 강서구 병의원·약국 (180곳) | 부산광역시 생활정보
+[write] guide/mart/      부산광역시 대형마트·동네 마트·편의점 휴무일·영업시간 (3,882곳) | 최신 확인
+[write] guide/mart/busanjin-gu/ 부산광역시 부산진구 마트·편의점 (453곳) | 부산광역시 생활정보
+[write] guide/mart/haeundae-gu/ 부산광역시 해운대구 마트·편의점 (384곳) | 부산광역시 생활정보
+[write] guide/mart/saha-gu/ 부산광역시 사하구 마트·편의점 (311곳) | 부산광역시 생활정보
+[write] guide/mart/sasang-gu/ 부산광역시 사상구 마트·편의점 (303곳) | 부산광역시 생활정보
+[write] guide/mart/geumjeong-gu/ 부산광역시 금정구 마트·편의점 (275곳) | 부산광역시 생활정보
+[write] guide/mart/buk-gu/ 부산광역시 북구 마트·편의점 (251곳) | 부산광역시 생활정보
+[write] guide/mart/dongrae-gu/ 부산광역시 동래구 마트·편의점 (247곳) | 부산광역시 생활정보
+[write] guide/mart/nam-gu/ 부산광역시 남구 마트·편의점 (240곳) | 부산광역시 생활정보
+[write] guide/mart/gangseo-gu/ 부산광역시 강서구 마트·편의점 (228곳) | 부산광역시 생활정보
+[write] guide/mart/gijang-gun/ 부산광역시 기장군 마트·편의점 (227곳) | 부산광역시 생활정보
+[write] guide/mart/suyeong-gu/ 부산광역시 수영구 마트·편의점 (209곳) | 부산광역시 생활정보
+[write] guide/mart/yeonje-gu/ 부산광역시 연제구 마트·편의점 (193곳) | 부산광역시 생활정보
+[write] guide/mart/yeongdo-gu/ 부산광역시 영도구 마트·편의점 (157곳) | 부산광역시 생활정보
+[write] guide/mart/dong-gu/ 부산광역시 동구 마트·편의점 (151곳) | 부산광역시 생활정보
+[write] guide/mart/seo-gu/ 부산광역시 서구 마트·편의점 (138곳) | 부산광역시 생활정보
+[write] guide/mart/jung-gu/ 부산광역시 중구 마트·편의점 (115곳) | 부산광역시 생활정보
+[write] guide/sports/    부산광역시 헬스장·요가·수영·태권도·공공체육시설 (3,479곳) | 부산광역시 생활정보
+[write] guide/sports/haeundae-gu/ 부산광역시 해운대구 운동·체육 시설 (481곳) | 부산광역시 생활정보
+[write] guide/sports/busanjin-gu/ 부산광역시 부산진구 운동·체육 시설 (397곳) | 부산광역시 생활정보
+[write] guide/sports/dongrae-gu/ 부산광역시 동래구 운동·체육 시설 (315곳) | 부산광역시 생활정보
+[write] guide/sports/gangseo-gu/ 부산광역시 강서구 운동·체육 시설 (266곳) | 부산광역시 생활정보
+[write] guide/sports/yeonje-gu/ 부산광역시 연제구 운동·체육 시설 (243곳) | 부산광역시 생활정보
+[write] guide/sports/geumjeong-gu/ 부산광역시 금정구 운동·체육 시설 (234곳) | 부산광역시 생활정보
+[write] guide/sports/buk-gu/ 부산광역시 북구 운동·체육 시설 (232곳) | 부산광역시 생활정보
+[write] guide/sports/suyeong-gu/ 부산광역시 수영구 운동·체육 시설 (229곳) | 부산광역시 생활정보
+[write] guide/sports/saha-gu/ 부산광역시 사하구 운동·체육 시설 (225곳) | 부산광역시 생활정보
+[write] guide/sports/nam-gu/ 부산광역시 남구 운동·체육 시설 (218곳) | 부산광역시 생활정보
+[write] guide/sports/gijang-gun/ 부산광역시 기장군 운동·체육 시설 (216곳) | 부산광역시 생활정보
+[write] guide/sports/sasang-gu/ 부산광역시 사상구 운동·체육 시설 (165곳) | 부산광역시 생활정보
+[write] guide/sports/dong-gu/ 부산광역시 동구 운동·체육 시설 (73곳) | 부산광역시 생활정보
+[write] guide/sports/seo-gu/ 부산광역시 서구 운동·체육 시설 (71곳) | 부산광역시 생활정보
+[write] guide/sports/yeongdo-gu/ 부산광역시 영도구 운동·체육 시설 (62곳) | 부산광역시 생활정보
+[write] guide/sports/jung-gu/ 부산광역시 중구 운동·체육 시설 (52곳) | 부산광역시 생활정보
+[write] guide/kids/      부산 겨울 실내 키즈카페·실내놀이터 (31곳) | 주말·무료 확인
+[write] guide/trip/      부산 2027년 겨울 실내 아이랑 갈만한곳 205곳 (실내 49곳·무료 78곳) | 최신 확인
+[write] guide/event/     부산광역시 이번 주 축제·주말 행사·어린이 공연 12건 (2026년 12월~2027년 2월) | 부산광역시 생활정보
+[write] guide/deal/      부산광역시 동네 할인·이벤트 75개 브랜드 (2026년 12월) | 부산광역시 생활정보
+[write] guide/bus/       부산광역시 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 부산광역시 생활정보
+[write] guide/dong/      부산광역시 동·읍·면별 생활정보 125곳 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보
+[write] guide/dong/yeonsan-dong/ (동·읍·면)
+[write] guide/dong/bujeon-dong/ (동·읍·면)
+[write] guide/dong/daeyeon-dong/ (동·읍·면)
+[write] guide/dong/u-dong/ (동·읍·면)
+[write] guide/dong/oncheon-dong/ (동·읍·면)
+[write] guide/dong/myeongji-dong/ (동·읍·면)
+[write] guide/dong/jwa-dong/ (동·읍·면)
+[write] guide/dong/gwangan-dong/ (동·읍·면)
+[write] guide/dong/hwamyeong-dong/ (동·읍·면)
+[write] guide/dong/gijang-eup/ (동·읍·면)
+[write] guide/dong/jeonggwan-eup/ (동·읍·면)
+[write] guide/dong/deokcheon-dong/ (동·읍·면)
+[write] guide/dong/yongho-dong/ (동·읍·면)
+[write] guide/dong/sajik-dong/ (동·읍·면)
+[write] guide/dong/jung-dong/ (동·읍·면)
+[write] guide/dong/banyeo-dong/ (동·읍·면)
+[write] guide/dong/guseo-dong/ (동·읍·면)
+[write] guide/dong/jangjeon-dong/ (동·읍·면)
+[write] guide/dong/hadan-dong/ (동·읍·면)
+[write] guide/dong/gaegeum-dong/ (동·읍·면)
+[write] guide/dong/namcheon-dong/ (동·읍·면)
+[write] guide/dong/dadae-dong/ (동·읍·면)
+[write] guide/dong/bugok-dong/ (동·읍·면)
+[write] guide/dong/geoje-dong/ (동·읍·면)
+[write] guide/dong/jaesong-dong/ (동·읍·면)
+[write] guide/dong/yangjeong-dong/ (동·읍·면)
+[write] guide/dong/goejeong-dong/ (동·읍·면)
+[write] guide/dong/anrak-dong/ (동·읍·면)
+[write] guide/dong/gupo-dong/ (동·읍·면)
+[write] guide/dong/danggam-dong/ (동·읍·면)
+[write] guide/dong/jeonpo-dong/ (동·읍·면)
+[write] guide/dong/jurye-dong/ (동·읍·면)
+[write] guide/dong/choryang-dong/ (동·읍·면)
+[write] guide/dong/gwaebeop-dong/ (동·읍·면)
+[write] guide/dong/jangrim-dong/ (동·읍·면)
+[write] guide/dong/mandeok-dong/ (동·읍·면)
+[write] guide/dong/beomcheon-dong/ (동·읍·면)
+[write] guide/dong/munhyeon-dong/ (동·읍·면)
+[write] guide/dong/beomil-dong/ (동·읍·면)
+[write] guide/dong/myeongryun-dong/ (동·읍·면)
+[write] guide/dong/dangri-dong/ (동·읍·면)
+[write] guide/dong/dongsam-dong/ (동·읍·면)
+[write] guide/dong/bansong-dong/ (동·읍·면)
+[write] guide/dong/ilgwang-eup/ (동·읍·면)
+[write] guide/dong/gaya-dong/ (동·읍·면)
+[write] guide/dong/namsan-dong/ (동·읍·면)
+[write] guide/dong/seodaesin-dong/ (동·읍·면)
+[write] guide/dong/seo-dong/ (동·읍·면)
+[write] guide/dong/mora-dong/ (동·읍·면)
+[write] guide/dong/suyeong-dong/ (동·읍·면)
+[write] guide/dong/sujeong-dong/ (동·읍·면)
+[write] guide/dong/mangmi-dong/ (동·읍·면)
+[write] guide/dong/choeup-dong/ (동·읍·면)
+[write] guide/dong/buam-dong/ (동·읍·면)
+[write] guide/dong/sinpyeong-dong/ (동·읍·면)
+[write] guide/dong/minrak-dong/ (동·읍·면)
+[write] guide/dong/suan-dong/ (동·읍·면)
+[write] guide/dong/daejeo-dong/ (동·읍·면)
+[write] guide/dong/hakjang-dong/ (동·읍·면)
+[write] guide/dong/nampo-dong/ (동·읍·면)
+[write] guide/dong/gamjeon-dong/ (동·읍·면)
+[write] guide/dong/deokpo-dong/ (동·읍·면)
+[write] guide/dong/myeongjang-dong/ (동·읍·면)
+[write] guide/dong/gamcheon-dong/ (동·읍·면)
+[write] guide/dong/geumgok-dong/ (동·읍·면)
+[write] guide/dong/dongdaesin-dong/ (동·읍·면)
+[write] guide/dong/eomgung-dong/ (동·읍·면)
+[write] guide/dong/cheonghak-dong/ (동·읍·면)
+[write] guide/dong/jangan-eup/ (동·읍·면)
+[write] guide/dong/sinho-dong/ (동·읍·면)
+[write] guide/dong/songjeong-dong/ (동·읍·면)
+[write] guide/dong/daegyo-dong/ (동·읍·면)
+[write] guide/dong/yeongseon-dong/ (동·읍·면)
+[write] guide/dong/yeonji-dong/ (동·읍·면)
+[write] guide/dong/jungang-dong/ (동·읍·면)
+[write] guide/dong/chungmu-dong/ (동·읍·면)
+[write] guide/dong/bupyeong-dong/ (동·읍·면)
+[write] guide/dong/amnam-dong/ (동·읍·면)
+[write] guide/dong/bongrae-dong/ (동·읍·면)
+[write] guide/dong/daecheong-dong/ (동·읍·면)
+[write] guide/dong/ami-dong/ (동·읍·면)
+[write] guide/dong/nakmin-dong/ (동·읍·면)
+[write] guide/dong/nambumin-dong/ (동·읍·면)
+[write] guide/dong/bosu-dong/ (동·읍·면)
+[write] guide/dong/geumsa-dong/ (동·읍·면)
+[write] guide/dong/samrak-dong/ (동·읍·면)
+[write] guide/dong/jwacheon-dong/ (동·읍·면)
+[write] guide/dong/toseong-dong/ (동·읍·면)
+[write] guide/dong/uam-dong/ (동·읍·면)
+[write] guide/dong/gamman-dong/ (동·읍·면)
+[write] guide/dong/namhang-dong/ (동·읍·면)
+[write] guide/dong/jisa-dong/ (동·읍·면)
+[write] guide/dong/gupyeong-dong/ (동·읍·면)
+[write] guide/dong/gwangbok-dong/ (동·읍·면)
+[write] guide/dong/donggwang-dong/ (동·읍·면)
+[write] guide/dong/yeongju-dong/ (동·읍·면)
+[write] guide/dong/gangdong-dong/ (동·읍·면)
+[write] guide/dong/bokcheon-dong/ (동·읍·면)
+[write] guide/dong/bumin-dong/ (동·읍·면)
+[write] guide/dong/yongdang-dong/ (동·읍·면)
+[write] guide/dong/cheongryong-dong/ (동·읍·면)
+[write] guide/dong/cheolma-myeon/ (동·읍·면)
+[write] guide/dong/sinseon-dong/ (동·읍·면)
+[write] guide/dong/noksan-dong/ (동·읍·면)
+[write] guide/dong/hwajeon-dong/ (동·읍·면)
+[write] guide/dong/dugu-dong/ (동·읍·면)
+[write] guide/dong/beombang-dong/ (동·읍·면)
+[write] guide/dong/hoedong-dong/ (동·읍·면)
+[write] guide/dong/changseon-dong/ (동·읍·면)
+[write] guide/dong/buyong-dong/ (동·읍·면)
+[write] guide/dong/chojang-dong/ (동·읍·면)
+[write] guide/dong/nopo-dong/ (동·읍·면)
+[write] guide/dong/seongbuk-dong/ (동·읍·면)
+[write] guide/dong/beomjeon-dong/ (동·읍·면)
+[write] guide/dong/chilsan-dong/ (동·읍·면)
+[write] guide/dong/gurang-dong/ (동·읍·면)
+[write] guide/dong/seokdae-dong/ (동·읍·면)
+[write] guide/dong/cheonseong-dong/ (동·읍·면)
+[write] guide/dong/daechang-dong/ (동·읍·면)
+[write] guide/dong/saenggok-dong/ (동·읍·면)
+[write] guide/dong/sinchang-dong/ (동·읍·면)
+[write] guide/dong/jukrim-dong/ (동·읍·면)
+[write] guide/dong/daepyeong-dong/ (동·읍·면)
+[write] guide/dong/daehang-dong/ (동·읍·면)
+[write] guide/dong/mieum-dong/ (동·읍·면)
+[sitemap] /workspace/cycle0101a/busan/sitemap.xml ← 183개 guide URL (동·읍·면 125곳 포함)
+{'path': '/guide/', 'bytes': 27387, 'text_len': 4534, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 70, 'parents': 1, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 생활정보 총정리 — 야간병원·약국, 마트 휴무일, 놀이터·키즈카페, 아이랑 갈만한곳 | 부산광역시', 'canonical': 'https://today-local.com/busan/guide/'}
+{'path': '/guide/hospital/', 'bytes': 32934, 'text_len': 5341, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 98, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 야간병원·휴일 문 여는 병원·소아과·약국 (7,345곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/'}
+{'path': '/guide/hospital/busanjin-gu/', 'bytes': 966063, 'text_len': 105634, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 4432, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 부산진구 병의원·약국 (1,104곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/busanjin-gu/'}
+{'path': '/guide/hospital/haeundae-gu/', 'bytes': 785278, 'text_len': 84569, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 3588, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 해운대구 병의원·약국 (890곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/haeundae-gu/'}
+{'path': '/guide/hospital/dongrae-gu/', 'bytes': 625001, 'text_len': 65804, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 2800, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동래구 병의원·약국 (693곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/dongrae-gu/'}
+{'path': '/guide/hospital/saha-gu/', 'bytes': 529082, 'text_len': 54263, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 2327, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 사하구 병의원·약국 (572곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/saha-gu/'}
+{'path': '/guide/hospital/nam-gu/', 'bytes': 491032, 'text_len': 50276, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 2182, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 남구 병의원·약국 (536곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/nam-gu/'}
+{'path': '/guide/hospital/yeonje-gu/', 'bytes': 479731, 'text_len': 48535, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 2066, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 연제구 병의원·약국 (509곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/yeonje-gu/'}
+{'path': '/guide/hospital/buk-gu/', 'bytes': 468365, 'text_len': 47501, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 2040, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 북구 병의원·약국 (500곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/buk-gu/'}
+{'path': '/guide/hospital/geumjeong-gu/', 'bytes': 446326, 'text_len': 44974, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1929, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 금정구 병의원·약국 (474곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/geumjeong-gu/'}
+{'path': '/guide/hospital/suyeong-gu/', 'bytes': 421290, 'text_len': 41814, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1793, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 수영구 병의원·약국 (439곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/suyeong-gu/'}
+{'path': '/guide/hospital/sasang-gu/', 'bytes': 331093, 'text_len': 31095, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1323, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 사상구 병의원·약국 (321곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/sasang-gu/'}
+{'path': '/guide/hospital/gijang-gun/', 'bytes': 299527, 'text_len': 28165, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1159, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 기장군 병의원·약국 (281곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/gijang-gun/'}
+{'path': '/guide/hospital/seo-gu/', 'bytes': 258108, 'text_len': 23556, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 985, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 서구 병의원·약국 (236곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/seo-gu/'}
+{'path': '/guide/hospital/dong-gu/', 'bytes': 246366, 'text_len': 21625, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 933, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동구 병의원·약국 (224곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/dong-gu/'}
+{'path': '/guide/hospital/jung-gu/', 'bytes': 230698, 'text_len': 19837, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 827, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 중구 병의원·약국 (197곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/jung-gu/'}
+{'path': '/guide/hospital/yeongdo-gu/', 'bytes': 223678, 'text_len': 18878, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 794, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 영도구 병의원·약국 (189곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/yeongdo-gu/'}
+{'path': '/guide/hospital/gangseo-gu/', 'bytes': 220239, 'text_len': 18321, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 758, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 강서구 병의원·약국 (180곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/hospital/gangseo-gu/'}
+{'path': '/guide/mart/', 'bytes': 31561, 'text_len': 5029, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 98, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 대형마트·동네 마트·편의점 휴무일·영업시간 (3,882곳) | 최신 확인', 'canonical': 'https://today-local.com/busan/guide/mart/'}
+{'path': '/guide/mart/busanjin-gu/', 'bytes': 405933, 'text_len': 38145, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1399, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 부산진구 마트·편의점 (453곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/busanjin-gu/'}
+{'path': '/guide/mart/haeundae-gu/', 'bytes': 349442, 'text_len': 32351, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1193, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 해운대구 마트·편의점 (384곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/haeundae-gu/'}
+{'path': '/guide/mart/saha-gu/', 'bytes': 293484, 'text_len': 25730, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 974, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 사하구 마트·편의점 (311곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/saha-gu/'}
+{'path': '/guide/mart/sasang-gu/', 'bytes': 285920, 'text_len': 24841, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 950, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 사상구 마트·편의점 (303곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/sasang-gu/'}
+{'path': '/guide/mart/geumjeong-gu/', 'bytes': 265982, 'text_len': 22555, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 864, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 금정구 마트·편의점 (275곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/geumjeong-gu/'}
+{'path': '/guide/mart/buk-gu/', 'bytes': 245928, 'text_len': 20508, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 794, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 북구 마트·편의점 (251곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/buk-gu/'}
+{'path': '/guide/mart/dongrae-gu/', 'bytes': 246714, 'text_len': 20662, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 782, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동래구 마트·편의점 (247곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/dongrae-gu/'}
+{'path': '/guide/mart/nam-gu/', 'bytes': 239257, 'text_len': 19892, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 761, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 남구 마트·편의점 (240곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/nam-gu/'}
+{'path': '/guide/mart/gangseo-gu/', 'bytes': 237693, 'text_len': 19917, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 721, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 강서구 마트·편의점 (228곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/gangseo-gu/'}
+{'path': '/guide/mart/gijang-gun/', 'bytes': 239489, 'text_len': 19987, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 722, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 기장군 마트·편의점 (227곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/gijang-gun/'}
+{'path': '/guide/mart/suyeong-gu/', 'bytes': 220921, 'text_len': 17913, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 669, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 수영구 마트·편의점 (209곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/suyeong-gu/'}
+{'path': '/guide/mart/yeonje-gu/', 'bytes': 208442, 'text_len': 16461, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 620, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 연제구 마트·편의점 (193곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/yeonje-gu/'}
+{'path': '/guide/mart/yeongdo-gu/', 'bytes': 179190, 'text_len': 12988, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 512, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 영도구 마트·편의점 (157곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/yeongdo-gu/'}
+{'path': '/guide/mart/dong-gu/', 'bytes': 172683, 'text_len': 12537, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 494, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동구 마트·편의점 (151곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/dong-gu/'}
+{'path': '/guide/mart/seo-gu/', 'bytes': 167074, 'text_len': 11893, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 454, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 서구 마트·편의점 (138곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/seo-gu/'}
+{'path': '/guide/mart/jung-gu/', 'bytes': 149387, 'text_len': 10360, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 386, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 중구 마트·편의점 (115곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/mart/jung-gu/'}
+{'path': '/guide/sports/', 'bytes': 32609, 'text_len': 5423, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 98, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 헬스장·요가·수영·태권도·공공체육시설 (3,479곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/'}
+{'path': '/guide/sports/haeundae-gu/', 'bytes': 404996, 'text_len': 34865, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1484, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 해운대구 운동·체육 시설 (481곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/haeundae-gu/'}
+{'path': '/guide/sports/busanjin-gu/', 'bytes': 354887, 'text_len': 29863, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1232, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 부산진구 운동·체육 시설 (397곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/busanjin-gu/'}
+{'path': '/guide/sports/dongrae-gu/', 'bytes': 288546, 'text_len': 23320, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 986, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동래구 운동·체육 시설 (315곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/dongrae-gu/'}
+{'path': '/guide/sports/gangseo-gu/', 'bytes': 256268, 'text_len': 19959, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 839, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 강서구 운동·체육 시설 (266곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/gangseo-gu/'}
+{'path': '/guide/sports/yeonje-gu/', 'bytes': 237537, 'text_len': 18000, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 770, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 연제구 운동·체육 시설 (243곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/yeonje-gu/'}
+{'path': '/guide/sports/geumjeong-gu/', 'bytes': 230228, 'text_len': 17551, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 743, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 금정구 운동·체육 시설 (234곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/geumjeong-gu/'}
+{'path': '/guide/sports/buk-gu/', 'bytes': 230190, 'text_len': 17186, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 737, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 북구 운동·체육 시설 (232곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/buk-gu/'}
+{'path': '/guide/sports/suyeong-gu/', 'bytes': 227956, 'text_len': 17173, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 728, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 수영구 운동·체육 시설 (229곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/suyeong-gu/'}
+{'path': '/guide/sports/saha-gu/', 'bytes': 224986, 'text_len': 16757, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 716, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 사하구 운동·체육 시설 (225곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/saha-gu/'}
+{'path': '/guide/sports/nam-gu/', 'bytes': 218025, 'text_len': 16102, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 695, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 남구 운동·체육 시설 (218곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/nam-gu/'}
+{'path': '/guide/sports/gijang-gun/', 'bytes': 222415, 'text_len': 16757, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 689, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 기장군 운동·체육 시설 (216곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/gijang-gun/'}
+{'path': '/guide/sports/sasang-gu/', 'bytes': 182224, 'text_len': 12486, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 536, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 사상구 운동·체육 시설 (165곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/sasang-gu/'}
+{'path': '/guide/sports/dong-gu/', 'bytes': 94943, 'text_len': 5936, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 260, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동구 운동·체육 시설 (73곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/dong-gu/'}
+{'path': '/guide/sports/seo-gu/', 'bytes': 93617, 'text_len': 5981, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 254, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 서구 운동·체육 시설 (71곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/seo-gu/'}
+{'path': '/guide/sports/yeongdo-gu/', 'bytes': 83530, 'text_len': 5231, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 227, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 영도구 운동·체육 시설 (62곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/yeongdo-gu/'}
+{'path': '/guide/sports/jung-gu/', 'bytes': 72757, 'text_len': 4666, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 197, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 중구 운동·체육 시설 (52곳) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/sports/jung-gu/'}
+{'path': '/guide/kids/', 'bytes': 86861, 'text_len': 5834, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 211, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산 겨울 실내 키즈카페·실내놀이터 (31곳) | 주말·무료 확인', 'canonical': 'https://today-local.com/busan/guide/kids/'}
+{'path': '/guide/trip/', 'bytes': 249093, 'text_len': 22366, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 436, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산 2027년 겨울 실내 아이랑 갈만한곳 205곳 (실내 49곳·무료 78곳) | 최신 확인', 'canonical': 'https://today-local.com/busan/guide/trip/'}
+{'path': '/guide/event/', 'bytes': 44496, 'text_len': 6958, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 57, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 이번 주 축제·주말 행사·어린이 공연 12건 (2026년 12월~2027년 2월) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/event/'}
+{'path': '/guide/deal/', 'bytes': 1849474, 'text_len': 217737, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 11538, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동네 할인·이벤트 75개 브랜드 (2026년 12월) | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/deal/'}
+{'path': '/guide/bus/', 'bytes': 724358, 'text_len': 247152, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 328, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/bus/'}
+{'path': '/guide/dong/', 'bytes': 40329, 'text_len': 5509, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 150, 'parents': 2, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동·읍·면별 생활정보 125곳 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/'}
+{'path': '/guide/dong/yeonsan-dong/', 'bytes': 561929, 'text_len': 68724, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1967, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '연제 연산동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/yeonsan-dong/'}
+{'path': '/guide/dong/bujeon-dong/', 'bytes': 518107, 'text_len': 62737, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1847, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 부전동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bujeon-dong/'}
+{'path': '/guide/dong/daeyeon-dong/', 'bytes': 401714, 'text_len': 50463, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1402, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 대연동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/daeyeon-dong/'}
+{'path': '/guide/dong/u-dong/', 'bytes': 384898, 'text_len': 45269, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1328, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 우동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/u-dong/'}
+{'path': '/guide/dong/oncheon-dong/', 'bytes': 355657, 'text_len': 44636, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1230, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 온천동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/oncheon-dong/'}
+{'path': '/guide/dong/myeongji-dong/', 'bytes': 322883, 'text_len': 43401, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1038, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 명지동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/myeongji-dong/'}
+{'path': '/guide/dong/jwa-dong/', 'bytes': 305524, 'text_len': 37736, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 1066, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 좌동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jwa-dong/'}
+{'path': '/guide/dong/gwangan-dong/', 'bytes': 285905, 'text_len': 36229, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 995, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '수영 광안동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gwangan-dong/'}
+{'path': '/guide/dong/hwamyeong-dong/', 'bytes': 245516, 'text_len': 30143, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 843, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 화명동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/hwamyeong-dong/'}
+{'path': '/guide/dong/gijang-eup/', 'bytes': 230025, 'text_len': 31402, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 742, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '기장읍 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gijang-eup/'}
+{'path': '/guide/dong/jeonggwan-eup/', 'bytes': 227405, 'text_len': 31236, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 740, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '기장 정관읍 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jeonggwan-eup/'}
+{'path': '/guide/dong/deokcheon-dong/', 'bytes': 208389, 'text_len': 25304, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 749, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 덕천동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/deokcheon-dong/'}
+{'path': '/guide/dong/yongho-dong/', 'bytes': 209828, 'text_len': 26939, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 758, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 용호동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/yongho-dong/'}
+{'path': '/guide/dong/sajik-dong/', 'bytes': 211544, 'text_len': 27094, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 725, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 사직동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/sajik-dong/'}
+{'path': '/guide/dong/jung-dong/', 'bytes': 197310, 'text_len': 22880, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 661, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 중동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jung-dong/'}
+{'path': '/guide/dong/banyeo-dong/', 'bytes': 195086, 'text_len': 24484, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 662, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 반여동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/banyeo-dong/'}
+{'path': '/guide/dong/guseo-dong/', 'bytes': 187899, 'text_len': 23312, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 653, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 구서동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/guseo-dong/'}
+{'path': '/guide/dong/jangjeon-dong/', 'bytes': 176951, 'text_len': 20982, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 593, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 장전동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jangjeon-dong/'}
+{'path': '/guide/dong/hadan-dong/', 'bytes': 193465, 'text_len': 25565, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 657, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 하단동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/hadan-dong/'}
+{'path': '/guide/dong/gaegeum-dong/', 'bytes': 183686, 'text_len': 22947, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 633, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 개금동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gaegeum-dong/'}
+{'path': '/guide/dong/namcheon-dong/', 'bytes': 177826, 'text_len': 21646, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 609, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '수영 남천동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/namcheon-dong/'}
+{'path': '/guide/dong/dadae-dong/', 'bytes': 182128, 'text_len': 23488, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 615, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 다대동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/dadae-dong/'}
+{'path': '/guide/dong/bugok-dong/', 'bytes': 170859, 'text_len': 20340, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 592, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 부곡동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bugok-dong/'}
+{'path': '/guide/dong/geoje-dong/', 'bytes': 178193, 'text_len': 22285, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 595, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '연제 거제동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/geoje-dong/'}
+{'path': '/guide/dong/jaesong-dong/', 'bytes': 176663, 'text_len': 21791, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 590, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 재송동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jaesong-dong/'}
+{'path': '/guide/dong/yangjeong-dong/', 'bytes': 172699, 'text_len': 21447, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 582, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 양정동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/yangjeong-dong/'}
+{'path': '/guide/dong/goejeong-dong/', 'bytes': 167402, 'text_len': 21633, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 596, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 괴정동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/goejeong-dong/'}
+{'path': '/guide/dong/anrak-dong/', 'bytes': 161901, 'text_len': 20334, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 569, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 안락동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/anrak-dong/'}
+{'path': '/guide/dong/gupo-dong/', 'bytes': 156506, 'text_len': 19338, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 536, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 구포동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gupo-dong/'}
+{'path': '/guide/dong/danggam-dong/', 'bytes': 151096, 'text_len': 18842, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 511, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 당감동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/danggam-dong/'}
+{'path': '/guide/dong/jeonpo-dong/', 'bytes': 149112, 'text_len': 18614, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 473, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 전포동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jeonpo-dong/'}
+{'path': '/guide/dong/jurye-dong/', 'bytes': 146288, 'text_len': 18055, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 482, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 주례동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jurye-dong/'}
+{'path': '/guide/dong/choryang-dong/', 'bytes': 142485, 'text_len': 17718, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 474, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 초량동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/choryang-dong/'}
+{'path': '/guide/dong/gwaebeop-dong/', 'bytes': 134991, 'text_len': 15851, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 453, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 괘법동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gwaebeop-dong/'}
+{'path': '/guide/dong/jangrim-dong/', 'bytes': 138227, 'text_len': 17172, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 466, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 장림동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jangrim-dong/'}
+{'path': '/guide/dong/mandeok-dong/', 'bytes': 128320, 'text_len': 16094, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 446, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 만덕동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/mandeok-dong/'}
+{'path': '/guide/dong/beomcheon-dong/', 'bytes': 123768, 'text_len': 14532, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 421, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 범천동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/beomcheon-dong/'}
+{'path': '/guide/dong/munhyeon-dong/', 'bytes': 123702, 'text_len': 15811, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 427, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 문현동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/munhyeon-dong/'}
+{'path': '/guide/dong/beomil-dong/', 'bytes': 119997, 'text_len': 15335, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 424, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 범일동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/beomil-dong/'}
+{'path': '/guide/dong/myeongryun-dong/', 'bytes': 119586, 'text_len': 15636, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 399, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 명륜동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/myeongryun-dong/'}
+{'path': '/guide/dong/dangri-dong/', 'bytes': 110737, 'text_len': 13342, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 391, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 당리동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/dangri-dong/'}
+{'path': '/guide/dong/dongsam-dong/', 'bytes': 113191, 'text_len': 14241, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 376, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 동삼동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/dongsam-dong/'}
+{'path': '/guide/dong/bansong-dong/', 'bytes': 114234, 'text_len': 14973, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 394, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 반송동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bansong-dong/'}
+{'path': '/guide/dong/ilgwang-eup/', 'bytes': 114849, 'text_len': 15290, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 365, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '기장 일광읍 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/ilgwang-eup/'}
+{'path': '/guide/dong/gaya-dong/', 'bytes': 116812, 'text_len': 16119, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 379, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 가야동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gaya-dong/'}
+{'path': '/guide/dong/namsan-dong/', 'bytes': 103763, 'text_len': 12598, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 354, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 남산동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/namsan-dong/'}
+{'path': '/guide/dong/seodaesin-dong/', 'bytes': 99798, 'text_len': 12136, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 343, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 서대신동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/seodaesin-dong/'}
+{'path': '/guide/dong/seo-dong/', 'bytes': 96889, 'text_len': 11816, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 352, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 서동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/seo-dong/'}
+{'path': '/guide/dong/mora-dong/', 'bytes': 96979, 'text_len': 12113, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 321, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 모라동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/mora-dong/'}
+{'path': '/guide/dong/suyeong-dong/', 'bytes': 90949, 'text_len': 10278, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 324, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '수영동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/suyeong-dong/'}
+{'path': '/guide/dong/sujeong-dong/', 'bytes': 89914, 'text_len': 10670, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 325, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 수정동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/sujeong-dong/'}
+{'path': '/guide/dong/mangmi-dong/', 'bytes': 91573, 'text_len': 11212, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 308, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '수영 망미동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/mangmi-dong/'}
+{'path': '/guide/dong/choeup-dong/', 'bytes': 89568, 'text_len': 10844, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 301, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 초읍동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/choeup-dong/'}
+{'path': '/guide/dong/buam-dong/', 'bytes': 87684, 'text_len': 10291, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 282, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 부암동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/buam-dong/'}
+{'path': '/guide/dong/sinpyeong-dong/', 'bytes': 85678, 'text_len': 10189, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 292, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 신평동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/sinpyeong-dong/'}
+{'path': '/guide/dong/minrak-dong/', 'bytes': 85255, 'text_len': 10134, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 275, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '수영 민락동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/minrak-dong/'}
+{'path': '/guide/dong/suan-dong/', 'bytes': 84735, 'text_len': 10009, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 305, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 수안동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/suan-dong/'}
+{'path': '/guide/dong/daejeo-dong/', 'bytes': 84507, 'text_len': 10807, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 260, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 대저동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/daejeo-dong/'}
+{'path': '/guide/dong/hakjang-dong/', 'bytes': 82392, 'text_len': 10392, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 282, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 학장동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/hakjang-dong/'}
+{'path': '/guide/dong/nampo-dong/', 'bytes': 82541, 'text_len': 10327, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 285, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 남포동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/nampo-dong/'}
+{'path': '/guide/dong/gamjeon-dong/', 'bytes': 74073, 'text_len': 8311, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 242, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 감전동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gamjeon-dong/'}
+{'path': '/guide/dong/deokpo-dong/', 'bytes': 70664, 'text_len': 8368, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 238, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 덕포동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/deokpo-dong/'}
+{'path': '/guide/dong/myeongjang-dong/', 'bytes': 71190, 'text_len': 8610, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 243, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 명장동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/myeongjang-dong/'}
+{'path': '/guide/dong/gamcheon-dong/', 'bytes': 69235, 'text_len': 8536, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 231, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 감천동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gamcheon-dong/'}
+{'path': '/guide/dong/geumgok-dong/', 'bytes': 68907, 'text_len': 8549, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 231, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 금곡동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/geumgok-dong/'}
+{'path': '/guide/dong/dongdaesin-dong/', 'bytes': 68179, 'text_len': 8443, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 229, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동대신동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/dongdaesin-dong/'}
+{'path': '/guide/dong/eomgung-dong/', 'bytes': 67733, 'text_len': 8466, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 227, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 엄궁동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/eomgung-dong/'}
+{'path': '/guide/dong/cheonghak-dong/', 'bytes': 62046, 'text_len': 7200, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 211, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 청학동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/cheonghak-dong/'}
+{'path': '/guide/dong/jangan-eup/', 'bytes': 67418, 'text_len': 8843, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 209, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '기장 장안읍 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jangan-eup/'}
+{'path': '/guide/dong/sinho-dong/', 'bytes': 63794, 'text_len': 7771, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 201, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 신호동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/sinho-dong/'}
+{'path': '/guide/dong/songjeong-dong/', 'bytes': 62209, 'text_len': 7445, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 192, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 송정동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/songjeong-dong/'}
+{'path': '/guide/dong/daegyo-dong/', 'bytes': 62941, 'text_len': 7612, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 221, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 대교동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/daegyo-dong/'}
+{'path': '/guide/dong/yeongseon-dong/', 'bytes': 58361, 'text_len': 6612, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 198, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 영선동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/yeongseon-dong/'}
+{'path': '/guide/dong/yeonji-dong/', 'bytes': 59389, 'text_len': 6941, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 200, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 연지동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/yeonji-dong/'}
+{'path': '/guide/dong/jungang-dong/', 'bytes': 111025, 'text_len': 23537, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 335, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 중앙동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jungang-dong/'}
+{'path': '/guide/dong/chungmu-dong/', 'bytes': 59820, 'text_len': 7371, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 214, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 충무동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/chungmu-dong/'}
+{'path': '/guide/dong/bupyeong-dong/', 'bytes': 54335, 'text_len': 6253, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 184, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 부평동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bupyeong-dong/'}
+{'path': '/guide/dong/amnam-dong/', 'bytes': 52597, 'text_len': 5933, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 176, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 암남동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/amnam-dong/'}
+{'path': '/guide/dong/bongrae-dong/', 'bytes': 51520, 'text_len': 5775, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 174, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 봉래동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bongrae-dong/'}
+{'path': '/guide/dong/daecheong-dong/', 'bytes': 53701, 'text_len': 6885, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 188, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 대청동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/daecheong-dong/'}
+{'path': '/guide/dong/ami-dong/', 'bytes': 44099, 'text_len': 4974, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 161, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 아미동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/ami-dong/'}
+{'path': '/guide/dong/nakmin-dong/', 'bytes': 42856, 'text_len': 4615, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 145, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 낙민동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/nakmin-dong/'}
+{'path': '/guide/dong/nambumin-dong/', 'bytes': 40321, 'text_len': 4232, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 141, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 남부민동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/nambumin-dong/'}
+{'path': '/guide/dong/bosu-dong/', 'bytes': 43040, 'text_len': 5200, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 144, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 보수동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bosu-dong/'}
+{'path': '/guide/dong/geumsa-dong/', 'bytes': 39580, 'text_len': 4118, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 131, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 금사동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/geumsa-dong/'}
+{'path': '/guide/dong/samrak-dong/', 'bytes': 39341, 'text_len': 4035, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 123, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사상 삼락동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/samrak-dong/'}
+{'path': '/guide/dong/jwacheon-dong/', 'bytes': 37735, 'text_len': 4019, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 133, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 좌천동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jwacheon-dong/'}
+{'path': '/guide/dong/toseong-dong/', 'bytes': 38343, 'text_len': 4320, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 130, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 토성동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/toseong-dong/'}
+{'path': '/guide/dong/uam-dong/', 'bytes': 35265, 'text_len': 3969, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 126, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 우암동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/uam-dong/'}
+{'path': '/guide/dong/gamman-dong/', 'bytes': 34680, 'text_len': 3770, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 120, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 감만동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gamman-dong/'}
+{'path': '/guide/dong/namhang-dong/', 'bytes': 35738, 'text_len': 4086, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 115, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 남항동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/namhang-dong/'}
+{'path': '/guide/dong/jisa-dong/', 'bytes': 36175, 'text_len': 4540, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 118, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 지사동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jisa-dong/'}
+{'path': '/guide/dong/gupyeong-dong/', 'bytes': 31739, 'text_len': 3475, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 102, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '사하 구평동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gupyeong-dong/'}
+{'path': '/guide/dong/gwangbok-dong/', 'bytes': 33431, 'text_len': 3982, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 116, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 광복동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gwangbok-dong/'}
+{'path': '/guide/dong/donggwang-dong/', 'bytes': 28944, 'text_len': 2974, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 104, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 동광동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/donggwang-dong/'}
+{'path': '/guide/dong/yeongju-dong/', 'bytes': 30005, 'text_len': 3084, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 100, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 영주동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/yeongju-dong/'}
+{'path': '/guide/dong/gangdong-dong/', 'bytes': 28363, 'text_len': 2723, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 93, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 강동동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gangdong-dong/'}
+{'path': '/guide/dong/bokcheon-dong/', 'bytes': 29198, 'text_len': 3011, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 101, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 복천동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bokcheon-dong/'}
+{'path': '/guide/dong/bumin-dong/', 'bytes': 31854, 'text_len': 3920, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 108, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 부민동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/bumin-dong/'}
+{'path': '/guide/dong/yongdang-dong/', 'bytes': 29398, 'text_len': 2983, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 97, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 용당동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/yongdang-dong/'}
+{'path': '/guide/dong/cheongryong-dong/', 'bytes': 27520, 'text_len': 2753, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 88, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 청룡동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/cheongryong-dong/'}
+{'path': '/guide/dong/cheolma-myeon/', 'bytes': 26097, 'text_len': 2736, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 86, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '기장 철마면 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/cheolma-myeon/'}
+{'path': '/guide/dong/sinseon-dong/', 'bytes': 25742, 'text_len': 2767, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 88, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 신선동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/sinseon-dong/'}
+{'path': '/guide/dong/noksan-dong/', 'bytes': 23631, 'text_len': 2363, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 78, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 녹산동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/noksan-dong/'}
+{'path': '/guide/dong/hwajeon-dong/', 'bytes': 23515, 'text_len': 2370, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 76, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 화전동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/hwajeon-dong/'}
+{'path': '/guide/dong/dugu-dong/', 'bytes': 22982, 'text_len': 2287, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 77, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 두구동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/dugu-dong/'}
+{'path': '/guide/dong/beombang-dong/', 'bytes': 23460, 'text_len': 2343, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 75, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 범방동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/beombang-dong/'}
+{'path': '/guide/dong/hoedong-dong/', 'bytes': 20011, 'text_len': 1712, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 68, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 회동동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/hoedong-dong/'}
+{'path': '/guide/dong/changseon-dong/', 'bytes': 20206, 'text_len': 1848, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 72, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 창선동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/changseon-dong/'}
+{'path': '/guide/dong/buyong-dong/', 'bytes': 19712, 'text_len': 1789, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 67, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 부용동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/buyong-dong/'}
+{'path': '/guide/dong/chojang-dong/', 'bytes': 18570, 'text_len': 1571, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 64, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 초장동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/chojang-dong/'}
+{'path': '/guide/dong/nopo-dong/', 'bytes': 17860, 'text_len': 1554, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 61, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '금정 노포동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/nopo-dong/'}
+{'path': '/guide/dong/seongbuk-dong/', 'bytes': 18270, 'text_len': 1563, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 61, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 성북동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/seongbuk-dong/'}
+{'path': '/guide/dong/beomjeon-dong/', 'bytes': 17507, 'text_len': 1492, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 60, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산진 범전동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/beomjeon-dong/'}
+{'path': '/guide/dong/chilsan-dong/', 'bytes': 16785, 'text_len': 1368, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 58, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '동래 칠산동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/chilsan-dong/'}
+{'path': '/guide/dong/gurang-dong/', 'bytes': 16064, 'text_len': 1306, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 56, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 구랑동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/gurang-dong/'}
+{'path': '/guide/dong/seokdae-dong/', 'bytes': 16375, 'text_len': 1328, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 56, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '해운대 석대동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/seokdae-dong/'}
+{'path': '/guide/dong/cheonseong-dong/', 'bytes': 16676, 'text_len': 1375, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 57, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 천성동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/cheonseong-dong/'}
+{'path': '/guide/dong/daechang-dong/', 'bytes': 15802, 'text_len': 1295, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 55, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 대창동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/daechang-dong/'}
+{'path': '/guide/dong/saenggok-dong/', 'bytes': 16282, 'text_len': 1398, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 55, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 생곡동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/saenggok-dong/'}
+{'path': '/guide/dong/sinchang-dong/', 'bytes': 16094, 'text_len': 1318, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 55, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '부산광역시 신창동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/sinchang-dong/'}
+{'path': '/guide/dong/jukrim-dong/', 'bytes': 15540, 'text_len': 1255, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 55, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 죽림동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/jukrim-dong/'}
+{'path': '/guide/dong/daepyeong-dong/', 'bytes': 14601, 'text_len': 1112, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 52, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '영도 대평동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/daepyeong-dong/'}
+{'path': '/guide/dong/daehang-dong/', 'bytes': 14946, 'text_len': 1181, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 53, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 대항동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/daehang-dong/'}
+{'path': '/guide/dong/mieum-dong/', 'bytes': 14745, 'text_len': 1150, 'h1': 1, 'ld': '1/1', 'ld_all': True, 'links': 52, 'parents': 3, 'tags_ok': True, 'tag_errors': [], 'title': '강서 미음동 생활정보 — 병원·약국·마트·놀이터·버스 | 부산광역시 생활정보', 'canonical': 'https://today-local.com/busan/guide/dong/mieum-dong/'}
+[check] 통과 — 페이지 183개(동·읍·면 125곳 포함)
