@@ -76,6 +76,7 @@ const DEAL_CAT = {
 };
 
 const ICONS = {
+  waste:'<path d="M4.6 7h14.8"/><path d="M9.6 7V4.6h4.8V7"/><path d="M6.4 7l1 12.4a1.6 1.6 0 0 0 1.6 1.5h6a1.6 1.6 0 0 0 1.6-1.5L17.6 7"/><path d="M10 11v5.6"/><path d="M14 11v5.6"/>',
   all:'<rect x="3.2" y="3.2" width="7.2" height="7.2" rx="2.2"/><rect x="13.6" y="3.2" width="7.2" height="7.2" rx="2.2"/><rect x="3.2" y="13.6" width="7.2" height="7.2" rx="2.2"/><rect x="13.6" y="13.6" width="7.2" height="7.2" rx="2.2"/>',
   korean:'<path d="M4 11.2h16a8 8 0 0 1-8 7.6 8 8 0 0 1-8-7.6Z"/><path d="M2.8 11.2h18.4"/><path d="M9.2 7.6c0-1.1.9-1.6.9-2.6"/><path d="M13.4 7.6c0-1.1.9-1.6.9-2.6"/>',
   western:'<path d="M7.2 3.4v6.2a2.4 2.4 0 0 0 4.8 0V3.4"/><path d="M9.6 9.6v11"/><path d="M17.4 3.2c-1.5 1.4-2.2 3.4-2.2 5.4 0 1.4.9 2.4 2.2 2.4v9.6"/>',
@@ -122,9 +123,7 @@ const TIERS = [
           ['일반의원','일반의원'],['치과','치과'],['한의원·한방','한의원·한방'],['안과·기타 전문과','안과·기타'],['종합병원·응급','종합병원·응급'],['병원·요양병원','병원·요양병원'],['약국','약국']] },
   { id:'mart',    label:'🛒 마트·편의',    sm:'🛒 마트·편의',   icon:'mart', cat:'mart',
     subs:[['대형마트·슈퍼','대형마트·슈퍼'],['동네마트·식자재','동네마트·식자재'],['전통시장','전통시장'],['편의점','편의점'],['생활·편의','생활·편의']] },
-  { id:'fitness', label:'💪 운동·체육',    sm:'💪 운동·체육',   icon:'fitness', cat:'fit',
-    subs:[['공공체육·수영','공공체육·수영'],['헬스·PT','헬스·PT'],['요가·필라테스','요가·필라테스'],
-          ['골프·스크린골프','골프'],['태권도·무예','태권도·무예']] },
+  { id:'waste',   label:'🗑️ 쓰레기·폐기물', sm:'🗑️ 쓰레기·폐기물', icon:'waste', cat:'waste', subs:[] },
   { id:'park',    label:'🛝 놀이터·키즈',  sm:'🛝 놀이터·키즈', icon:'park', cat:'park',
     subs:[['근린공원·놀이터','근린공원·놀이터'],['키즈카페','키즈카페']] },
   { id:'kids',    label:'🚗 나들이',       sm:'🚗 나들이', icon:'kids', cat:'kids',
@@ -139,8 +138,15 @@ const TIERS = [
 ];
 /* ⭐ 즐겨찾기는 3×3 9번째 칸에서 검색창 옆 작은 별 버튼으로 이동(2026-12-09 파일럿).
    탭 목록에는 없지만 state.tier='fav' 화면은 그대로 쓴다. */
+/* 2027-01-02: 상단 탭 '운동·체육'을 빼고 '쓰레기·폐기물'로 교체(확정).
+   운동·체육 데이터·가이드(guide/sports/)는 그대로 보존하고 푸터·쓰레기 탭 링크로 진입한다. */
+const HIDDEN_TIERS = [
+  { id:'fitness', label:'💪 운동·체육',    sm:'💪 운동·체육',   icon:'fitness', cat:'fit',
+      subs:[['공공체육·수영','공공체육·수영'],['헬스·PT','헬스·PT'],['요가·필라테스','요가·필라테스'],
+            ['골프·스크린골프','골프'],['태권도·무예','태권도·무예']] },
+];
 const TIER_MAP = {};
-TIERS.forEach(t => TIER_MAP[t.id] = t);
+TIERS.concat(HIDDEN_TIERS).forEach(t => TIER_MAP[t.id] = t);
 
 /* 블록(카드 묶음) 스타일 */
 const META = {
@@ -184,7 +190,8 @@ const BLOCKS = {
   kids:['1h','2h'],
   events:[],
   deal:[],
-  bus:[]
+  bus:[],
+  waste:[]
 };
 
 const isKid = o => o.cat === 'kids';
@@ -406,6 +413,7 @@ function inSub(o, tier, sub){
 }
 function tierCount(tier){
   if (tier === 'bus') return null;
+  if (tier === 'waste') return null;   /* 정적 안내 탭 — 개수 없음 */
   if (tier === 'fav') return favTotal();
   if (tier === 'hotdeal') return null;   /* 실시간 데이터 — 개수는 탭 안에서 센다 */
   if (tier === 'events') return EVENTS.length;
@@ -483,7 +491,7 @@ function chipRow(label, items, act, mod){
 
 function renderSubs(){
   const t = TIER_MAP[state.tier];
-  if (state.tier === 'fav' || state.tier === 'hotdeal'){ el.subs.classList.remove('on'); el.subs.innerHTML = ''; return; }
+  if (state.tier === 'fav' || state.tier === 'hotdeal' || state.tier === 'waste'){ el.subs.classList.remove('on'); el.subs.innerHTML = ''; return; }
   if (state.tier === 'deal'){
     el.subs.classList.add('on');
     const chips = (t.subs || []).filter(([id]) => id === 'all' || id === 'live' || dealSubCount(id) > 0);
@@ -1164,12 +1172,57 @@ if (geobtn) geobtn.addEventListener('click', () => {
 });
 
 
+
+/* ── 🗑️ 쓰레기·폐기물 탭 1차 — 지자체 공식 페이지 확인분만 수록 (2027-01-02) ── */
+const WASTE_INFO = {"city": "부산광역시", "title": "부산광역시 쓰레기·폐기물 한눈에", "intro": "부산광역시 공식 안내에서 확인한 내용만 담았습니다. 동네별 수거일·품목별 수수료는 아래 공식 페이지에서 확인하세요.", "sections": [{"city": "부산광역시 (공통 안내)", "bulk": {"tag": "대형폐기물", "title": "대형폐기물 신고·배출 방법", "when": "구·군별 신고 창구 상이 — 구청 온라인 신청 / ‘여기로’ / ‘빼기’ / 대행업체 전화", "steps": ["대상: 품명 식별이 가능한 가구, 가전제품, 사무용 기자재, 침구류 등 종량제 규격봉투에 담을 수 없는 폐기물", "부산은 구·군별로 신고 창구·수수료·수거 업체가 달라 주소지 구·군 안내를 기준으로 신청해야 합니다.", "신청 방법 예: 구청 홈페이지 온라인 신청(남구·수영구·기장군 등), ‘여기로’(중구·연제구 등), ‘빼기’(강서구 등), 수거 대행업체 전화(금정구·사상구 등)", "수수료는 구·군 조례 별표 기준이며, 신고한 품목·규격과 실제 배출 품목이 다르면 수거되지 않거나 추가 비용이 붙습니다.", "신고 없이 배출하면 100만원 이하의 과태료가 부과됩니다."], "note": "아래 구·군별 안내에서 신청 방법과 담당 연락처를 확인하세요.", "links": []}, "cards": [{"tag": "폐가전", "title": "폐가전제품 무상방문수거", "when": "평일 운영 · 1599-0903", "bullets": ["TV·냉장고·세탁기·에어컨 등 대형 폐가전은 <b>무상 방문수거</b>로 처리합니다.", "신청: <b>1599-0903</b> 또는 <a href=\"https://www.15990903.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">www.15990903.or.kr</a> (평일 운영 · 주말·공휴일 휴무)"], "note": "원형이 훼손되지 않은 대형 폐가전은 1599-0903에서 무상수거하며, 훼손된 제품은 대형폐기물로 유상 처리합니다."}], "contacts": [{"name": "부산 강서구 자원순환과", "note": "빼기·전화 신청", "tel": "051-970-4432"}, {"name": "부산 금정구 자원순환과", "note": "(유)우리환경 051-526-9787~9", "tel": "051-519-4434"}, {"name": "부산 기장군 청소자원과", "note": "기장군도시관리공단 051-792-4722", "tel": "051-709-4435"}, {"name": "부산 사상구 청소행정과", "note": "(유)우리환경 051-324-4600", "tel": "051-310-4338"}, {"name": "부산 수영구 환경위생과", "note": "대남환경 051-628-1525~6", "tel": "051-610-4487"}, {"name": "부산 연제구 자원순환과", "note": "㈜연성기업 051-754-1512", "tel": "051-665-4434"}, {"name": "폐가전 무상방문수거", "note": "24시간 접수 · 평일 운영", "tel": "1599-0903"}], "links": []}, {"city": "부산 강서구", "bulk": {"tag": "대형폐기물", "title": "대형폐기물 신고·배출 방법", "when": "앱·홈페이지 ‘빼기’ 신청 · 전화 부산광역시자원재활용센타 051-972-7550", "steps": ["대상: 가구류, 폐목재, 대형유리 등 종량제 규격봉투를 사용할 수 없는 제품", "<b>앱·홈페이지</b>: 앱 ‘빼기’ 또는 <a href=\"https://bbegi.com/\" target=\"_blank\" rel=\"noopener noreferrer\">bbegi.com</a>에서 수거 신청", "<b>전화 신청</b>: 부산광역시자원재활용센타 051-972-7550 (051-971-9220, 051-973-5119도 안내)", "품명에 명시되지 않은 대형폐기물은 종류와 규격을 감안해 유사한 품목의 수수료를 준용합니다.", "신고 없이 무단투기하면 100만원 이하의 과태료가 부과됩니다."], "note": "품목·규격별 수수료는 강서구 ‘대형폐기물’ 페이지의 주요품목 및 수수료 표에서 확인하세요.", "links": [{"label": "강서구 대형폐기물 배출 안내", "url": "https://www.bsgangseo.go.kr/portal/contents.do?mid=0304010500"}, {"label": "빼기 홈페이지", "url": "https://bbegi.com/"}]}, "cards": [{"tag": "폐가전", "title": "폐가전제품 무상방문수거", "when": "평일 운영 · 1599-0903", "bullets": ["TV·냉장고·세탁기·에어컨 등 대형 폐가전은 <b>무상 방문수거</b>로 처리합니다.", "신청: <b>1599-0903</b> 또는 <a href=\"https://www.15990903.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">www.15990903.or.kr</a> (평일 운영 · 주말·공휴일 휴무)"], "note": "원형이 훼손된 폐가전은 무상수거 대상이 아니므로 대형폐기물로 신고해야 합니다."}], "contacts": [{"name": "부산 강서구 자원순환과", "note": "대형폐기물 담당", "tel": "051-970-4432"}, {"name": "부산광역시자원재활용센타", "note": "대형폐기물 전화 신청·수거", "tel": "051-972-7550"}, {"name": "폐가전 무상방문수거", "note": "24시간 접수 · 평일 운영", "tel": "1599-0903"}], "links": [{"label": "강서구 대형폐기물 배출 안내", "url": "https://www.bsgangseo.go.kr/portal/contents.do?mid=0304010500"}, {"label": "빼기 홈페이지", "url": "https://bbegi.com/"}]}, {"city": "부산 금정구", "bulk": {"tag": "대형폐기물", "title": "대형폐기물 신고·배출 방법", "when": "(유)우리환경 전화 051-526-9787~9 · 네이버스토어·카카오톡 채널 신청", "steps": ["대상: 이불·베개·담요 등 원단류와 솜, 가구·사무용 기자재·생활용품 등 품명 식별이 가능한 폐기물(나무, 전기방석, 장난감, 우산, 장판, 도배지, 가방, 액자, 쿠션, 벽시계, 폐소화기 등)", "<b>수거 업체</b>: (유)우리환경 051-526-9787~9", "<b>네이버스토어</b>: ‘유한회사 우리환경’ 검색 → ‘부산금정구 대형폐기물’에서 신청", "<b>카카오톡 채널</b>: ‘부산 금정구 대형폐기물 (유)우리환경’ 채널로도 신청", "품명에 명시되지 않은 대형폐기물은 종류와 규격을 감안해 유사 품목의 수수료를 준용합니다."], "note": "수수료는 금정구 조례 별표(대형폐기물 수집·운반·처리 수수료) 기준이며, 페이지에서 수수료표를 내려받을 수 있습니다.", "links": [{"label": "금정구 대형폐기물 안내", "url": "https://www.geumjeong.go.kr/index.geumj?menuCd=DOM_000000133011000000"}]}, "cards": [{"tag": "폐가전", "title": "폐가전제품 무상방문수거", "when": "평일 운영 · 1599-0903", "bullets": ["TV·냉장고·세탁기·에어컨 등 대형 폐가전은 <b>무상 방문수거</b>로 처리합니다.", "신청: <b>1599-0903</b> 또는 <a href=\"https://www.15990903.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">www.15990903.or.kr</a> (평일 운영 · 주말·공휴일 휴무)"], "note": "수거 대상이 아닌 가전은 대행업체를 통해 유상 처리합니다."}], "contacts": [{"name": "부산 금정구 자원순환과", "note": "대형폐기물 담당", "tel": "051-519-4434"}, {"name": "(유)우리환경", "note": "대형폐기물 수거 업체(9788~9)", "tel": "051-526-9787"}, {"name": "폐가전 무상방문수거", "note": "24시간 접수 · 평일 운영", "tel": "1599-0903"}], "links": [{"label": "금정구 대형폐기물 안내", "url": "https://www.geumjeong.go.kr/index.geumj?menuCd=DOM_000000133011000000"}]}, {"city": "부산 기장군", "bulk": {"tag": "대형폐기물", "title": "대형폐기물 신고·배출 방법", "when": "스마트클린기장(smartclean-gijang.kr) 24시간 접수 · 기장군도시관리공단 051-792-4722, 4723", "steps": ["대상: 품명 식별이 가능한 가구(침대·책상 등), 이불, 사무용 기자재 등 종량제 규격봉투에 담을 수 없는 폐기물", "<b>인터넷</b>: 포털에서 “스마트클린기장” 검색 또는 <a href=\"https://www.smartclean-gijang.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">smartclean-gijang.kr</a> → 개인 인증 → 신청서 작성(폐기물 사진 등록)·수수료 결제 → 배출번호 카카오톡(또는 문자) 수신 후 폐기물에 기재 → 배출 → 수거", "<b>전화 신청</b>: 기장군도시관리공단 051-792-4722, 4723 (접수 051-792-4725 · 08~17시, 공휴일 휴무)", "인터넷 접수는 24시간, 수거는 08시~17시(공휴일 휴무)입니다.", "배출번호를 기재하지 않으면 수거하지 않으며, 배출품목과 결제금액이 다르면 추가금액이 발생할 수 있습니다."], "note": "품명에 명시되지 않은 폐기물은 유사 품목 수수료를 준용합니다. 징수 근거: 부산광역시기장군 폐기물관리 및 수수료 등에 관한 조례.", "links": [{"label": "기장군 대형폐기물", "url": "https://gijang.go.kr/index.gijang?menuCd=DOM_000000104006001004"}, {"label": "스마트클린기장", "url": "https://www.smartclean-gijang.kr/"}]}, "cards": [{"tag": "폐가전", "title": "폐가전제품 무상방문수거", "when": "평일 운영 · 1599-0903", "bullets": ["TV·냉장고·세탁기·에어컨 등 대형 폐가전은 <b>무상 방문수거</b>로 처리합니다.", "신청: <b>1599-0903</b> 또는 <a href=\"https://www.15990903.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">www.15990903.or.kr</a> (평일 운영 · 주말·공휴일 휴무)"], "note": "대형폐가전이 아닌 품목·원형이 훼손된 가전은 대형폐기물로 신고해야 합니다."}], "contacts": [{"name": "부산 기장군 문화환경국 청소자원과", "note": "대형폐기물 담당", "tel": "051-709-4435"}, {"name": "기장군도시관리공단", "note": "대형폐기물 전화 접수(4723·4725)", "tel": "051-792-4722"}, {"name": "폐가전 무상방문수거", "note": "24시간 접수 · 평일 운영", "tel": "1599-0903"}], "links": [{"label": "기장군 대형폐기물", "url": "https://gijang.go.kr/index.gijang?menuCd=DOM_000000104006001004"}, {"label": "스마트클린기장", "url": "https://www.smartclean-gijang.kr/"}]}, {"city": "부산 사상구", "bulk": {"tag": "대형폐기물", "title": "대형폐기물 신고·배출 방법", "when": "(유)우리환경 전화 051-324-4600 · 홈페이지 uuri.kr", "steps": ["대상: 가구류·가전제품·주방위생용품 등 종량제봉투에 담기 어려운 폐기물(폐가구 등)", "<b>수거신청</b>: (유)우리환경 051-324-4600 또는 홈페이지 <a href=\"http://uuri.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">uuri.kr</a>", "대형폐가전은 무상수거(1599-0903) 대상이며, 원형이 훼손된 대형폐가전은 수수료표에 따라 유상 처리합니다.", "소형가전제품(오디오세트·청소기·전자레인지 등)은 대형폐기물 수수료 부과 제외 품목으로 별도 안내합니다.", "불친절 신고·문의: 사상구 청소행정과 051-310-4338"], "note": "수수료는 사상구 조례 별표 기준 품목·규격별로 다릅니다. 사상구 홈페이지가 작업 환경에서 열리지 않아 상세 절차는 직접 확인하지 못했습니다(링크 미검증).", "links": [{"label": "사상구 대형폐기물 처리 안내", "url": "https://www.sasang.go.kr/index.sasang?menuCd=DOM_000000110002000000"}]}, "cards": [{"tag": "폐가전", "title": "폐가전제품 무상방문수거", "when": "평일 운영 · 1599-0903", "bullets": ["TV·냉장고·세탁기·에어컨 등 대형 폐가전은 <b>무상 방문수거</b>로 처리합니다.", "신청: <b>1599-0903</b> 또는 <a href=\"https://www.15990903.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">www.15990903.or.kr</a> (평일 운영 · 주말·공휴일 휴무)"], "note": "원형이 훼손된 대형폐가전은 대형폐기물 수수료표에 따라 유상 처리합니다."}], "contacts": [{"name": "부산 사상구 청소행정과", "note": "대형폐기물·불친절 신고", "tel": "051-310-4338"}, {"name": "(유)우리환경", "note": "대형폐기물 수거신청·수거 대행", "tel": "051-324-4600"}, {"name": "폐가전 무상방문수거", "note": "24시간 접수 · 평일 운영", "tel": "1599-0903"}], "links": [{"label": "사상구 대형폐기물 처리 안내", "url": "https://www.sasang.go.kr/index.sasang?menuCd=DOM_000000110002000000"}]}, {"city": "부산 수영구", "bulk": {"tag": "대형폐기물", "title": "대형폐기물 신고·배출 방법", "when": "수영구청 홈페이지 인터넷 신청 · 대남환경 전화 051-628-1525~6", "steps": ["대상: 가구·가전제품·생활용품 등 종량제봉투에 담기 어려운 대형폐기물", "<b>인터넷 신청</b>: 수영구청 홈페이지 → 환경/위생/청소 → 생활폐기물/재활용 → 대형폐기물 수거 안내 → 신청하기", "<b>전화 신청</b>: 대남환경 051-628-1525, 051-628-1526 → 접수 후 현장 방문 품목 확인 → 영수증 발급 및 수거", "수거: 접수 순서에 따라 당일 또는 익일 수거(일요일 제외), 수거시간은 평일~토요일 08:00~17:00입니다.", "배출: 대문 앞 또는 업소 1층 앞 도로 위, 공동주택은 관리사무소 지정 장소에 배출합니다."], "note": "정확한 처리수수료는 수거기사의 현장 확인 후 결정됩니다. 품목별 요금표는 수영구청 ‘대형폐기물 수거 안내’에서 확인하세요. 수영구 홈페이지가 작업 환경에서 열리지 않아 링크는 미검증입니다.", "links": [{"label": "수영구 대형폐기물 수거 안내", "url": "https://www.suyeong.go.kr/index.suyeong?menuCd=DOM_000000112005005001"}]}, "cards": [{"tag": "폐가전", "title": "폐가전제품 무상방문수거", "when": "평일 운영 · 1599-0903", "bullets": ["TV·냉장고·세탁기·에어컨 등 대형 폐가전은 <b>무상 방문수거</b>로 처리합니다.", "신청: <b>1599-0903</b> 또는 <a href=\"https://www.15990903.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">www.15990903.or.kr</a> (평일 운영 · 주말·공휴일 휴무)"], "note": "1m 미만 소형가전은 매주 수요일 배출 시 무상수거하며, 옥매트·조명기기류·목재 재질의 전자제품은 크기와 관계없이 대형폐기물로 처리합니다."}], "contacts": [{"name": "부산 수영구 환경위생과", "note": "대형폐기물 담당", "tel": "051-610-4487"}, {"name": "대남환경", "note": "대형폐기물 접수·수거(628-1526)", "tel": "051-628-1525"}, {"name": "폐가전 무상방문수거", "note": "24시간 접수 · 평일 운영", "tel": "1599-0903"}], "links": [{"label": "수영구 대형폐기물 수거 안내", "url": "https://www.suyeong.go.kr/index.suyeong?menuCd=DOM_000000112005005001"}]}, {"city": "부산 연제구", "bulk": {"tag": "대형폐기물", "title": "대형폐기물 신고·배출 방법", "when": "㈜연성기업 전화 051-754-1512 · ‘여기로’ 앱·홈페이지", "steps": ["대상: 품명 식별이 가능한 가구, 가전제품, 사무용 기자재, 냉·난방기 등 종량제 규격봉투에 넣어 배출할 수 없는 폐기물", "<b>전화 접수</b>: ㈜연성기업 051-754-1512 — 수거일 하루 전 또는 오전 7시까지 배출(접수 시 배출일자 안내), 동·호수 또는 배출자 표시", "<b>앱·홈페이지</b>: ‘여기로’ 앱 또는 <a href=\"https://www.yeogiro24.co.kr/web/index.html\" target=\"_blank\" rel=\"noopener noreferrer\">yeogiro24.co.kr</a> 접수 → 배출일자 기준 다음날 수거, 배출번호 표시 후 배출", "배출 장소: 공동주택은 지정장소, 단독주택은 대문 앞(또는 건물 앞)이며 품목별로 구분해 배출합니다.", "확인이 어려운 물품과 깨진 유리 등은 마대에 넣어 배출합니다. 높이 1m 미만 소형가전은 무상수거 가능합니다."], "note": "열거되지 않은 품목은 유사 품목의 수수료를 준용하며, 재질·성상·별도 장착 품에 따라 추가 비용이 발생할 수 있습니다. 신청 품목과 배출 품목이 다르면 수거 불가 또는 추가 비용이 발생합니다.", "links": [{"label": "연제구 대형폐기물배출 및 수거", "url": "https://www.yeonje.go.kr/portal/contents.do?mId=0602020300"}, {"label": "여기로 홈페이지", "url": "https://www.yeogiro24.co.kr/web/index.html"}]}, "cards": [{"tag": "폐가전", "title": "폐가전제품 무상방문수거", "when": "평일 운영 · 1599-0903", "bullets": ["TV·냉장고·세탁기·에어컨 등 대형 폐가전은 <b>무상 방문수거</b>로 처리합니다.", "신청: <b>1599-0903</b> 또는 <a href=\"https://www.15990903.or.kr/\" target=\"_blank\" rel=\"noopener noreferrer\">www.15990903.or.kr</a> (평일 운영 · 주말·공휴일 휴무)"], "note": "원형이 훼손(냉장고 냉각기·세탁기 모터 손실 등)된 경우 무상수거가 되지 않아 대행업체에 전화 신청합니다."}], "contacts": [{"name": "부산 연제구 자원순환과", "note": "대형폐기물 담당", "tel": "051-665-4434"}, {"name": "㈜연성기업", "note": "대형폐기물 수거업체(연제구 전지역)", "tel": "051-754-1512"}, {"name": "폐가전 무상방문수거", "note": "24시간 접수 · 평일 운영", "tel": "1599-0903"}], "links": [{"label": "연제구 대형폐기물배출 및 수거", "url": "https://www.yeonje.go.kr/portal/contents.do?mId=0602020300"}, {"label": "여기로 홈페이지", "url": "https://www.yeogiro24.co.kr/web/index.html"}]}], "sources": [{"label": "강서구 대형폐기물 배출 안내", "url": "https://www.bsgangseo.go.kr/portal/contents.do?mid=0304010500"}, {"label": "금정구 대형폐기물 안내", "url": "https://www.geumjeong.go.kr/index.geumj?menuCd=DOM_000000133011000000"}, {"label": "기장군 대형폐기물", "url": "https://gijang.go.kr/index.gijang?menuCd=DOM_000000104006001004"}, {"label": "사상구 대형폐기물 처리 안내", "url": "https://www.sasang.go.kr/index.sasang?menuCd=DOM_000000110002000000"}, {"label": "수영구 대형폐기물 수거 안내", "url": "https://www.suyeong.go.kr/index.suyeong?menuCd=DOM_000000112005005001"}, {"label": "연제구 대형폐기물배출 및 수거", "url": "https://www.yeonje.go.kr/portal/contents.do?mId=0602020300"}, {"label": "빼기 홈페이지", "url": "https://bbegi.com/"}, {"label": "여기로 홈페이지", "url": "https://www.yeogiro24.co.kr/web/index.html"}], "unknown": "확인일: 2027-01-02 · 동네별 배출 요일·세부 수수료는 지자체 공식 페이지에서 확인해 주세요"};
+function wstTel(t){ return String(t || '').replace(/[^0-9+]/g, ''); }
+function wstLinkHtml(l){ return `<a class="wst-link ext" href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label}</a>`; }
+function renderWaste(){
+  const w = WASTE_INFO;
+  const multi = w.sections.length > 1;
+  const secs = w.sections.map(s => {
+    const b = s.bulk;
+    const bulk = `<section class="wst-card">`
+      + `<h3 class="wst-sec-t"><span class="wst-tag">${b.tag}</span>${b.title}</h3>`
+      + (b.when ? `<p class="wst-when">${b.when}</p>` : '')
+      + `<ol class="wst-steps">${b.steps.map(x => `<li>${x}</li>`).join('')}</ol>`
+      + (b.note ? `<p class="wst-note">${b.note}</p>` : '')
+      + (b.links && b.links.length ? `<div class="wst-links">${b.links.map(wstLinkHtml).join('')}</div>` : '')
+      + `</section>`;
+    const cards = s.cards.map(c => `<section class="wst-card">`
+      + `<h3 class="wst-sec-t"><span class="wst-tag">${c.tag}</span>${c.title}</h3>`
+      + (c.when ? `<p class="wst-when">${c.when}</p>` : '')
+      + `<ul class="wst-list">${c.bullets.map(x => `<li>${x}</li>`).join('')}</ul>`
+      + (c.note ? `<p class="wst-note">${c.note}</p>` : '')
+      + `</section>`).join('');
+    const contacts = `<section class="wst-card">`
+      + `<h3 class="wst-sec-t"><span class="wst-tag">문의</span>담당 부서 · 전화번호</h3>`
+      + `<ul class="wst-contact">${s.contacts.map(c => `<li><b>${c.name}</b>${c.note ? ' · ' + c.note : ''}${c.tel ? ` <a href="tel:${wstTel(c.tel)}">${c.tel}</a>` : ''}</li>`).join('')}</ul>`
+      + `</section>`;
+    const links = (s.links && s.links.length ? `<section class="wst-card">`
+      + `<h3 class="wst-sec-t"><span class="wst-tag">바로가기</span>공식 쓰레기 배출 안내</h3>`
+      + `<div class="wst-links">${s.links.map(wstLinkHtml).join('')}</div>`
+      + `</section>` : '');
+    return (multi ? `<h3 class="wst-city">${s.city}</h3>` : '') + bulk + cards + contacts + links;
+  }).join('');
+  const src = `<div class="wst-src">`
+    + `<p><b>출처</b> · ${w.sources.map(s => `<a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.label}</a>`).join(' · ')}</p>`
+    + `<p>${w.unknown}</p>`
+    + `<p><a class="wst-sports" href="./guide/sports/">운동·체육 정보 보기 →</a></p>`
+    + `</div>`;
+  el.list.innerHTML = `<div class="wst">`
+    + `<div class="wst-head"><h2>${w.title}</h2><p>${w.intro}</p></div>`
+    + secs + src + `</div>`;
+  el.count.innerHTML = `<span class="where">쓰레기·폐기물</span> <b>${w.city}</b> 공식 안내`;
+}
+
 function render(){
   if (state.tier === 'fav') renderFav();
   else if (state.tier === 'hotdeal') renderHotdeal();
   else if (state.tier === 'bus') renderBus();
   else if (state.tier === 'events') renderEvents();
   else if (state.tier === 'deal') renderDeals();
+  else if (state.tier === 'waste') renderWaste();
   else renderPlaces();
   markDistances();
 }
@@ -1209,10 +1262,10 @@ function selectTier(id){
   const gr = document.querySelector('.georow');
   /* 내 위치 버튼은 히어로에 늘 보이게 둔다 (2026-12-15) */
   if (geoState.on && (id === 'bus' || id === 'events' || id === 'fav')) geoMsg('', false);
-  if (id === 'bus' || id === 'fav'){ state.q = ''; el.q.value = ''; el.searchbox.classList.remove('has-q'); }
-  el.searchbox.style.display = (id === 'bus' || id === 'hotdeal') ? 'none' : '';
+  if (id === 'bus' || id === 'fav' || id === 'waste'){ state.q = ''; el.q.value = ''; el.searchbox.classList.remove('has-q'); }
+  el.searchbox.style.display = (id === 'bus' || id === 'hotdeal' || id === 'waste') ? 'none' : '';
   (function(){ const tr = document.getElementById('townrow'); if (tr) tr.style.display = ['clinic','mart','fitness','park'].indexOf(id) >= 0 ? '' : 'none'; })();
-  if (el.searchrow) el.searchrow.classList.toggle('solo', id === 'bus' || id === 'hotdeal');
+  if (el.searchrow) el.searchrow.classList.toggle('solo', id === 'bus' || id === 'hotdeal' || id === 'waste');
   renderAll();
   scrollListTop();
 }
